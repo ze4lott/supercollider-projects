@@ -1,0 +1,17 @@
+# SuperCollider
+*.scx
+*.schelp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Backups
+*~
+*.bak
+
+# Logs
+*.log
+
+# Audio renders (opcional)
+renders/
