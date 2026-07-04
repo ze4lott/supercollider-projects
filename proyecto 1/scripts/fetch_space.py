@@ -1,0 +1,4 @@
+moon_phase
+solar_activity
+solar_wind
+mode
